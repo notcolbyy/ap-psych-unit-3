@@ -30,14 +30,16 @@
 </section>
 <noscript><p>Turn on JavaScript to load the guide and practice activities.</p></noscript>
 <p id="loading" role="status">Loading the guide…</p>
-<div id="guide" hidden>
-<div class="study-nav">
+<div id="guide" class="study-shell" hidden>
+<aside class="study-nav" aria-label="Study navigation and progress" id="study-rail">
 <nav class="modes" id="mode-nav" aria-label="Study modes"></nav>
 <div class="filters">
 <label for="topic">Topic</label>
 <select id="topic"></select>
 </div>
-</div>
+<p id="quick-progress" class="quick-progress" role="status" aria-atomic="true"></p>
+</aside>
+<div class="study-work">
 <section id="mode-view" aria-label="Current study activity"></section>
 <section id="settings" class="utility" aria-label="Progress and settings">
 <details>
@@ -57,10 +59,10 @@
 <label for="theme">Theme</label>
 <select id="theme"><option value="auto">System</option><option value="light">Light</option><option value="dark" selected>Dark</option></select>
 <label class="check-control"><input type="checkbox" id="sound"> Practice sounds</label>
-<label class="check-control"><input type="checkbox" id="confetti"> Confetti</label>
 </div>
 </details>
 </section>
+</div>
 </div>
 <section id="print-guide" aria-label="Printable study guide"></section>
 </main>
