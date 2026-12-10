@@ -301,3 +301,5 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 .cheat-jump a { font-size: .9rem; padding: .12rem .35rem; }
 @media (min-width: 48rem) { .cheat-jump { grid-template-columns: repeat(3,minmax(0,1fr)); } }
 @media print { .table-wrap { overflow: visible; } }
+/* Retain minimum width when the shared control-label rule also applies. */
+.mode-controls label.dok-segment { min-inline-size: 44px; }
